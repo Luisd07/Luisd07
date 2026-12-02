@@ -27,16 +27,6 @@ I'm the Development Director at KartChaser, where we produce live broadcasts of 
 
 Most of my time goes into our timing system, which turns the raw feed from the track into laps, positions and results as they happen and puts them on screen. Before KartChaser, I spent three summers interning at Chevron.
 
-## 📡 From the track to the screen
-
-```mermaid
-flowchart LR
-    TRACK["Timing system at the track"] --> PI["Raspberry Pi forwarder<br/>(buffers when offline)"]
-    PI --> CLOUD["Timing service<br/>FastAPI + PostgreSQL"]
-    CLOUD --> GFX["Live TV graphics<br/>Singular.live"]
-    CLOUD --> WEB["KartChaser website and app"]
-    CREW["Production crew<br/>Companion + Stream Deck"] --> GFX
-```
 
 ## 🛠️ What I Work With
 
